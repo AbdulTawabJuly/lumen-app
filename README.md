@@ -2,7 +2,7 @@
 
 Lumen is an app for your Mac. It makes your wallpaper move.
 
-Leaves fall, clouds drift, rain comes down. There are 44 wallpapers, and you choose the ones you want. Lumen is free.
+Leaves fall, clouds drift, rain comes down. There are 48 wallpapers, and you choose the ones you want. Lumen is free.
 
 **[Download Lumen](https://github.com/AbdulTawabJuly/lumen-app/releases/latest/download/Lumen.dmg)**
 
@@ -34,7 +34,7 @@ Leaves fall, clouds drift, rain comes down. There are 44 wallpapers, and you cho
 - [Updates](#updates)
 - [What Lumen sends](#what-lumen-sends)
 - [Where your wallpapers are kept](#where-your-wallpapers-are-kept)
-- [All 44 wallpapers](#all-44-wallpapers)
+- [All 48 wallpapers](#all-48-wallpapers)
 - [For artists](#for-artists)
 
 ## What you need
@@ -251,12 +251,13 @@ Each file name starts with a short name, followed by letters and numbers. Most a
 | Moonlit Lighthouse | `lighthouse` |
 | Mountain Sunset | `valley` |
 | Red Moon Ronin | `samurai` |
+| Round the Globe | `orbit` |
 | Sleeping Cat | `nap` |
 | Sunset for Two | `duet` |
 
 Beside this folder is one called **Desktop**. It holds a still picture of each wallpaper you have used. macOS needs these pictures, so leave them there.
 
-## All 44 wallpapers
+## All 48 wallpapers
 
 - **Fuji Autumn**: Mount Fuji in autumn. Leaves fall, birds fly past, and a man fishes on the lake.
 - **Itachi**: a red sky with birds around the moon. At night the moon turns blood red.
@@ -302,6 +303,10 @@ Beside this folder is one called **Desktop**. It holds a still picture of each w
 - **Wind Turbines**: great turbines turn over a meadow. Clouds drift away from you, and shooting stars fall.
 - **Sunset for Two**: two people sit on a bench by a still lake at sunset. The lake shows the clouds upside down.
 - **Xueyi**: she stands in chains between two tall pillars at sunset. Crows fly past, and one lands on a pillar.
+- **Three Mice**: three mice with cables for tails. They talk, walk once round in a circle and sit down again.
+- **Water Bombers**: a plane drops water balloons. They burst at the bottom of your screen.
+- **Paper Bag**: a happy stick figure puts a smiling paper bag on the head of an angry one. Then they dance away.
+- **Round the Globe**: a small ship flies round a globe full of stars.
 
 ## For artists
 
