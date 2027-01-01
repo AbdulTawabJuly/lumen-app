@@ -190,6 +190,8 @@ Lumen closes and opens again in the new version, with the same wallpaper.
 
 There is no hurry. If you do not press the button, the update goes in when you quit Lumen.
 
+Sometimes a new version repairs something serious. If Lumen is in your **Applications** folder, it then installs that version and restarts by itself. It waits until you have closed the panel and your wallpapers have finished downloading.
+
 If Lumen says that it cannot update itself, it is not in your **Applications** folder, or you may not change files there. Then install the new version by hand, with the [steps above](#install-lumen).
 
 To look for an update yourself:
@@ -205,7 +207,7 @@ Lumen has no account and no sign-in. It does not collect anything about you.
 
 Lumen uses the internet only for this:
 
-- Once a day it asks GitHub if there is a new version of Lumen. If there is one, it downloads it.
+- It asks GitHub if there is a new version of Lumen. It does this every hour, each time Lumen starts, and each time you open the panel. If there is a new version, it downloads it.
 - It downloads the wallpapers you choose.
 - If an update changes a wallpaper you already have, it downloads the new one.
 
