@@ -6,6 +6,8 @@ Leaves fall, clouds drift, rain comes down. There are 50 wallpapers, and you cho
 
 **[Download Lumen](https://github.com/AbdulTawabJuly/lumen-app/releases/latest/download/Lumen.dmg)**
 
+![Number of downloads](https://img.shields.io/github/downloads/AbdulTawabJuly/lumen-app/Lumen.dmg?displayAssetName=false&label=downloads&color=blue)
+
 <table>
   <tr>
     <td align="center"><img src="pictures/fuji.jpg" width="260" alt="Mount Fuji in autumn, behind a lake"><br>Fuji Autumn</td>
