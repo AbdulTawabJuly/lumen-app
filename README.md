@@ -2,7 +2,7 @@
 
 Lumen is an app for your Mac. It makes your wallpaper move.
 
-Leaves fall, clouds drift, rain comes down. There are 51 wallpapers, and you choose the ones you want. Lumen is free.
+Leaves fall, clouds drift, rain comes down. There are 50 wallpapers, and you choose the ones you want. Lumen is free.
 
 **[Download Lumen](https://github.com/AbdulTawabJuly/lumen-app/releases/latest/download/Lumen.dmg)**
 
@@ -34,7 +34,7 @@ Leaves fall, clouds drift, rain comes down. There are 51 wallpapers, and you cho
 - [Updates](#updates)
 - [What Lumen sends](#what-lumen-sends)
 - [Where your wallpapers are kept](#where-your-wallpapers-are-kept)
-- [All 51 wallpapers](#all-51-wallpapers)
+- [All 50 wallpapers](#all-50-wallpapers)
 - [For artists](#for-artists)
 
 ## What you need
@@ -254,13 +254,12 @@ Each file name starts with a short name, followed by letters and numbers. Most a
 | Mountain Sunset | `valley` |
 | Red Moon Ronin | `samurai` |
 | Round the Globe | `orbit` |
-| Johnny Bravo | `johnny` |
 | Sleeping Cat | `nap` |
 | Sunset for Two | `duet` |
 
 Beside this folder is one called **Desktop**. It holds a still picture of each wallpaper you have used. macOS needs these pictures, so leave them there.
 
-## All 51 wallpapers
+## All 50 wallpapers
 
 - **Fuji Autumn**: Mount Fuji in autumn. Leaves fall, birds fly past, and a man fishes on the lake.
 - **Itachi**: a red sky with birds around the moon. At night the moon turns blood red.
@@ -310,7 +309,6 @@ Beside this folder is one called **Desktop**. It holds a still picture of each w
 - **Water Bombers**: a plane drops water balloons. They burst at the bottom of your screen.
 - **Paper Bag**: a happy stick figure puts a smiling paper bag on the head of an angry one. Then they dance away.
 - **Round the Globe**: a small ship flies round a globe full of stars.
-- **Johnny Bravo**: Johnny plants his feet, reaches left, swings right and holds the pose before starting again.
 - **Snow Angel**: an astronaut lies among the stars and makes a snow angel. The stars glitter like fresh snow.
 - **Break Dance**: a stick figure steps, spins on his head, freezes on one hand and flips over backwards. Each flip earns a tiny smile.
 
